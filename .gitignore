@@ -1,0 +1,15 @@
+bin/
+*.elf
+*.bin
+!jk-ram*.bin
+*.map
+*.d
+.kdev4/
+*.kdev4
+__pycache__/
+backup/
+firmware/test/build/
+
+# tools/jk-info-save.py: they hold passwords
+jk-info-*.json
+jk-info-*.jkcfg

@@ -1,0 +1,11 @@
+/* Made into bin/bootloader.ld by the Makefile: the C preprocessor with
+ * firmware/update.h (the MCU's chip.h) */
+
+/* The bootloader: the start of flash, BOOT_CODE_MAX of BOOT_SIZE (update.h) */
+MEMORY
+{
+	rom (rx)  : ORIGIN = BOOT_ADDR, LENGTH = BOOT_CODE_MAX
+	ram (rwx) : ORIGIN = RAM_START, LENGTH = CHIP_RAM_SIZE
+}
+
+INCLUDE cortex-m-generic.ld
